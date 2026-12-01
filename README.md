@@ -22,7 +22,7 @@ classDiagram
         +isHonorStudent() boolean
         +getStudentProfile() void
     }
-
+```
 
 ## Test Cases for `Student` Class (`test_student.py`)
 
